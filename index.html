@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
@@ -30,18 +29,18 @@ img{max-width:100%;display:block;}
 
 /* ═══════════════ HEADER ═══════════════ */
 header{
-background:var(–navy);height:64px;padding:0 40px;
+background:var(--navy);height:64px;padding:0 40px;
 display:flex;align-items:center;justify-content:space-between;
 position:sticky;top:0;z-index:300;
 box-shadow:0 1px 0 rgba(255,255,255,.06);
 }
-.logo{display:flex;align-items:center;gap:9px;font-family:‘Raleway’,sans-serif;font-weight:800;font-size:1.1em;color:#fff;}
-.logo-badge{background:var(–blue);border-radius:6px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:.9em;}
+.logo{display:flex;align-items:center;gap:9px;font-family:'Raleway',sans-serif;font-weight:800;font-size:1.1em;color:#fff;}
+.logo-badge{background:var(--blue);border-radius:6px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:.9em;}
 nav{display:flex;align-items:center;gap:2px;}
 nav a{color:rgba(255,255,255,.6);font-size:.85em;font-weight:500;padding:7px 13px;border-radius:6px;transition:.15s;}
 nav a:hover{color:#fff;background:rgba(255,255,255,.08);}
-.nav-btn{background:var(–blue)!important;color:#fff!important;font-weight:600!important;}
-.nav-btn:hover{background:var(–blue2)!important;}
+.nav-btn{background:var(--blue)!important;color:#fff!important;font-weight:600!important;}
+.nav-btn:hover{background:var(--blue2)!important;}
 
 /* ═══════════════ HERO ═══════════════ */
 .hero{
@@ -49,7 +48,7 @@ background:linear-gradient(145deg,#0d1b2e 0%,#162848 55%,#1a3562 100%);
 padding:88px 40px 80px;position:relative;overflow:hidden;
 }
 .hero::before{
-content:’’;position:absolute;right:-60px;top:-60px;
+content:'';position:absolute;right:-60px;top:-60px;
 width:480px;height:480px;
 background:radial-gradient(circle,rgba(29,106,245,.15) 0%,transparent 65%);
 pointer-events:none;
@@ -65,7 +64,7 @@ letter-spacing:.06em;text-transform:uppercase;
 .pulse{width:6px;height:6px;background:#22d3ee;border-radius:50%;animation:pulse 2s infinite;}
 @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
 h1{
-font-family:‘Raleway’,sans-serif;font-weight:800;
+font-family:'Raleway',sans-serif;font-weight:800;
 font-size:clamp(1.85em,3.6vw,2.85em);color:#fff;
 line-height:1.08;letter-spacing:-.03em;margin-bottom:16px;
 }
@@ -73,15 +72,14 @@ h1 em{font-style:normal;color:#60a5fa;}
 .hero-sub{color:rgba(255,255,255,.65);font-size:.97em;line-height:1.7;margin-bottom:30px;max-width:480px;}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px;}
 .btn-main{
-background:var(–blue);color:#fff;padding:12px 24px;border-radius:8px;
-font-weight:700;font-size:.9em;font-family:‘Raleway’,sans-serif;
+background:var(--blue);color:#fff;padding:12px 24px;border-radius:8px;
+font-weight:700;font-size:.9em;font-family:'Raleway',sans-serif;
 display:inline-flex;align-items:center;gap:7px;transition:.2s;
 }
-.btn-main:hover{background:var(–blue2);transform:translateY(-1px);box-shadow:0 6px 18px rgba(29,106,245,.35);}
+.btn-main:hover{background:var(--blue2);transform:translateY(-1px);box-shadow:0 6px 18px rgba(29,106,245,.35);}
 .btn-ghost{color:rgba(255,255,255,.8);padding:12px 22px;border-radius:8px;font-size:.9em;border:1px solid rgba(255,255,255,.22);transition:.2s;}
 .btn-ghost:hover{border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.06);}
 
-/* WiFi warning in hero */
 .wifi-warn{
 display:inline-flex;align-items:center;gap:8px;
 background:rgba(180,83,9,.25);border:1px solid rgba(251,191,36,.3);
@@ -89,7 +87,6 @@ color:#fde68a;font-size:.78em;font-weight:500;
 padding:7px 14px;border-radius:8px;line-height:1.4;
 }
 
-/* Hero card */
 .hcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:26px;backdrop-filter:blur(8px);}
 .hcard-title{font-size:.68em;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:16px;}
 .hc-row{display:flex;align-items:center;gap:11px;padding:11px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:8px;margin-bottom:7px;transition:.18s;}
@@ -101,39 +98,39 @@ padding:7px 14px;border-radius:8px;line-height:1.4;
 .hc-ico.g{background:rgba(21,128,61,.28);}
 .hc-name{font-weight:600;font-size:.86em;color:#fff;}
 .hc-sub{font-size:.72em;color:rgba(255,255,255,.4);}
-.hc-price{margin-left:auto;font-family:‘Raleway’,sans-serif;font-weight:800;color:#60a5fa;font-size:.95em;white-space:nowrap;}
+.hc-price{margin-left:auto;font-family:'Raleway',sans-serif;font-weight:800;color:#60a5fa;font-size:.95em;white-space:nowrap;}
 
 /* ═══════════════ TRUST ═══════════════ */
 .trust{background:#111d2e;border-bottom:1px solid rgba(255,255,255,.06);padding:14px 40px;}
 .trust-inner{max-width:1080px;margin:auto;display:flex;justify-content:center;gap:36px;flex-wrap:wrap;}
 .ti{display:flex;align-items:center;gap:7px;font-size:.8em;font-weight:500;color:rgba(255,255,255,.5);}
 .ti-ok{width:14px;height:14px;background:#22c55e;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.ti-ok::after{content:‘✓’;font-size:.65em;color:#fff;font-weight:700;}
+.ti-ok::after{content:'✓';font-size:.65em;color:#fff;font-weight:700;}
 
 /* ═══════════════ LAYOUT ═══════════════ */
 .sec{padding:72px 40px;}
-.sec-alt{background:var(–bg);}
+.sec-alt{background:var(--bg);}
 .w{max-width:1080px;margin:auto;}
 .sh{margin-bottom:44px;}
 .lbl{display:inline-block;font-size:.7em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:11px;}
-.lbl-b{background:var(–blue-lt);color:var(–blue);}
-.lbl-g{background:var(–green-lt);color:var(–green);}
-.lbl-a{background:var(–amber-lt);color:var(–amber);}
-h2{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:clamp(1.45em,2.6vw,2.1em);color:var(–navy);letter-spacing:-.025em;line-height:1.15;margin-bottom:9px;}
-.sdesc{color:var(–gray2);font-size:.92em;max-width:500px;line-height:1.7;}
+.lbl-b{background:var(--blue-lt);color:var(--blue);}
+.lbl-g{background:var(--green-lt);color:var(--green);}
+.lbl-a{background:var(--amber-lt);color:var(--amber);}
+h2{font-family:'Raleway',sans-serif;font-weight:800;font-size:clamp(1.45em,2.6vw,2.1em);color:var(--navy);letter-spacing:-.025em;line-height:1.15;margin-bottom:9px;}
+.sdesc{color:var(--gray2);font-size:.92em;max-width:500px;line-height:1.7;}
 
 /* ═══════════════ STEPS ═══════════════ */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(–border);border-radius:var(–r);overflow:hidden;}
-.step{background:var(–white);padding:28px 22px;transition:.2s;}
-.step:hover{background:var(–blue-lt);}
-.step-n{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:2em;color:var(–border);line-height:1;margin-bottom:12px;}
-.step h3{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:.92em;color:var(–navy);margin-bottom:7px;}
-.step p{font-size:.84em;color:var(–gray2);line-height:1.6;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border-radius:var(--r);overflow:hidden;}
+.step{background:var(--white);padding:28px 22px;transition:.2s;}
+.step:hover{background:var(--blue-lt);}
+.step-n{font-family:'Raleway',sans-serif;font-weight:800;font-size:2em;color:var(--border);line-height:1;margin-bottom:12px;}
+.step h3{font-family:'Raleway',sans-serif;font-weight:700;font-size:.92em;color:var(--navy);margin-bottom:7px;}
+.step p{font-size:.84em;color:var(--gray2);line-height:1.6;}
 
 /* ═══════════════ PASSERELLE ═══════════════ */
-.gw-row{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(–navy);border-radius:14px;padding:36px;margin-bottom:36px;}
+.gw-row{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(--navy);border-radius:14px;padding:36px;margin-bottom:36px;}
 .gw-lbl{display:inline-block;background:rgba(29,106,245,.25);color:#93c5fd;font-size:.68em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px;}
-.gw-row h3{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:1.3em;color:#fff;margin-bottom:10px;letter-spacing:-.02em;}
+.gw-row h3{font-family:'Raleway',sans-serif;font-weight:800;font-size:1.3em;color:#fff;margin-bottom:10px;letter-spacing:-.02em;}
 .gw-row p{font-size:.86em;color:rgba(255,255,255,.6);line-height:1.7;}
 .gw-feats{display:flex;flex-direction:column;gap:9px;}
 .gw-feat{display:flex;gap:11px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:12px 14px;}
@@ -148,112 +145,107 @@ border-radius:8px;font-size:.8em;color:#fde68a;line-height:1.5;
 
 /* ═══════════════ PRODUITS GRILLE ═══════════════ */
 .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
-.pc{background:var(–white);border:1px solid var(–border);border-radius:var(–r);padding:20px 16px;text-align:center;transition:.2s;cursor:default;}
-.pc:hover{border-color:var(–blue);box-shadow:var(–sh2);transform:translateY(-2px);}
+.pc{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:20px 16px;text-align:center;transition:.2s;cursor:default;}
+.pc:hover{border-color:var(--blue);box-shadow:var(--sh2);transform:translateY(-2px);}
 .pc-img{width:64px;height:64px;margin:0 auto 12px;position:relative;}
 .pc-img img{width:100%;height:100%;object-fit:contain;}
-.pc-name{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:.88em;color:var(–navy);margin-bottom:4px;}
-.pc-desc{font-size:.78em;color:var(–gray2);line-height:1.5;margin-bottom:8px;}
+.pc-name{font-family:'Raleway',sans-serif;font-weight:700;font-size:.88em;color:var(--navy);margin-bottom:4px;}
+.pc-desc{font-size:.78em;color:var(--gray2);line-height:1.5;margin-bottom:8px;}
 .badge{display:inline-block;font-size:.68em;font-weight:700;padding:2px 9px;border-radius:20px;}
-.badge-g{background:var(–green-lt);color:var(–green);}
-.badge-b{background:var(–blue-lt);color:var(–blue);}
-.badge-a{background:var(–amber-lt);color:var(–amber);}
+.badge-g{background:var(--green-lt);color:var(--green);}
+.badge-b{background:var(--blue-lt);color:var(--blue);}
+.badge-a{background:var(--amber-lt);color:var(--amber);}
 
 /* ═══════════════ ÉVOLUTIF ═══════════════ */
 .evol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px;}
-.evol-card{background:var(–white);border:1px solid var(–border);border-radius:var(–r);padding:18px 16px;display:flex;gap:13px;align-items:flex-start;transition:.2s;}
-.evol-card:hover{border-color:var(–blue);box-shadow:var(–sh);}
+.evol-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:18px 16px;display:flex;gap:13px;align-items:flex-start;transition:.2s;}
+.evol-card:hover{border-color:var(--blue);box-shadow:var(--sh);}
 .ec-ico{font-size:1.3em;flex-shrink:0;margin-top:2px;}
-.ec-title{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:.88em;color:var(–navy);margin-bottom:3px;}
-.ec-desc{font-size:.78em;color:var(–gray2);line-height:1.5;}
+.ec-title{font-family:'Raleway',sans-serif;font-weight:700;font-size:.88em;color:var(--navy);margin-bottom:3px;}
+.ec-desc{font-size:.78em;color:var(--gray2);line-height:1.5;}
 
 /* ═══════════════ COMPARATIF ═══════════════ */
-.ct{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(–r);overflow:hidden;box-shadow:var(–sh2);}
-.ct thead tr{background:var(–navy);}
-.ct th{padding:13px 17px;text-align:left;font-family:‘Raleway’,sans-serif;font-weight:600;font-size:.78em;color:rgba(255,255,255,.7);letter-spacing:.04em;}
-.ct td{padding:12px 17px;font-size:.86em;border-bottom:1px solid var(–border);vertical-align:middle;}
+.ct{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh2);}
+.ct thead tr{background:var(--navy);}
+.ct th{padding:13px 17px;text-align:left;font-family:'Raleway',sans-serif;font-weight:600;font-size:.78em;color:rgba(255,255,255,.7);letter-spacing:.04em;}
+.ct td{padding:12px 17px;font-size:.86em;border-bottom:1px solid var(--border);vertical-align:middle;}
 .ct tr:last-child td{border-bottom:none;}
-.ct tr:hover td{background:var(–bg);}
+.ct tr:hover td{background:var(--bg);}
 .ct tr.hl td{background:linear-gradient(90deg,#f0f7ff,#f0fdf4);}
-.ct td:first-child{font-weight:600;color:var(–navy);}
+.ct td:first-child{font-weight:600;color:var(--navy);}
 .chip{display:inline-flex;align-items:center;gap:4px;font-size:.75em;font-weight:600;padding:2px 9px;border-radius:20px;}
-.cg{background:var(–green-lt);color:var(–green);}
-.cr{background:var(–red-lt);color:var(–red);}
-.cb{background:var(–blue-lt);color:var(–blue);}
-.ca{background:var(–amber-lt);color:var(–amber);}
-.callout{margin-top:14px;padding:13px 17px;background:var(–blue-lt);border-left:3px solid var(–blue);border-radius:0 8px 8px 0;font-size:.83em;color:#1e40af;line-height:1.6;}
+.cg{background:var(--green-lt);color:var(--green);}
+.cr{background:var(--red-lt);color:var(--red);}
+.cb{background:var(--blue-lt);color:var(--blue);}
+.ca{background:var(--amber-lt);color:var(--amber);}
+.callout{margin-top:14px;padding:13px 17px;background:var(--blue-lt);border-left:3px solid var(--blue);border-radius:0 8px 8px 0;font-size:.83em;color:#1e40af;line-height:1.6;}
 
 /* ═══════════════ PACKS ═══════════════ */
 .packs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px;}
-.pk{background:var(–white);border:2px solid var(–border);border-radius:14px;padding:28px 22px;position:relative;transition:.22s;}
-.pk:hover{border-color:var(–blue);box-shadow:var(–sh3);transform:translateY(-3px);}
-.pk.pop{border-color:var(–blue);box-shadow:0 6px 28px rgba(29,106,245,.14);}
-.pk-ribbon{position:absolute;top:-1px;right:18px;background:var(–blue);color:#fff;font-size:.66em;font-weight:700;padding:5px 13px;border-radius:0 0 7px 7px;letter-spacing:.05em;}
+.pk{background:var(--white);border:2px solid var(--border);border-radius:14px;padding:28px 22px;position:relative;transition:.22s;}
+.pk:hover{border-color:var(--blue);box-shadow:var(--sh3);transform:translateY(-3px);}
+.pk.pop{border-color:var(--blue);box-shadow:0 6px 28px rgba(29,106,245,.14);}
+.pk-ribbon{position:absolute;top:-1px;right:18px;background:var(--blue);color:#fff;font-size:.66em;font-weight:700;padding:5px 13px;border-radius:0 0 7px 7px;letter-spacing:.05em;}
 .pk-ico{font-size:1.7em;margin-bottom:12px;}
-.pk-lbl{font-size:.68em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(–blue);margin-bottom:3px;}
-.pk-title{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:1.1em;color:var(–navy);margin-bottom:4px;}
-.pk-desc{font-size:.82em;color:var(–gray2);margin-bottom:16px;line-height:1.5;}
+.pk-lbl{font-size:.68em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:3px;}
+.pk-title{font-family:'Raleway',sans-serif;font-weight:800;font-size:1.1em;color:var(--navy);margin-bottom:4px;}
+.pk-desc{font-size:.82em;color:var(--gray2);margin-bottom:16px;line-height:1.5;}
 
-/* Prix pack avec détail */
 .pk-price-row{display:flex;align-items:baseline;gap:6px;margin-bottom:3px;}
-.pk-price{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:2em;color:var(–navy);line-height:1;}
+.pk-price{font-family:'Raleway',sans-serif;font-weight:800;font-size:2em;color:var(--navy);line-height:1;}
 .pk-price sup{font-size:.42em;vertical-align:top;margin-top:8px;}
-.pk-cost{font-size:.72em;color:var(–gray3);}
-.pk-margin{font-size:.72em;color:var(–green);font-weight:600;}
-.pk-note{font-size:.74em;color:var(–gray3);margin-bottom:18px;}
-.div{height:1px;background:var(–border);margin:14px 0;}
+.pk-note{font-size:.74em;color:var(--gray3);margin-bottom:18px;}
+.div{height:1px;background:var(--border);margin:14px 0;}
 .pf{list-style:none;margin-bottom:22px;}
-.pf li{font-size:.84em;padding:6px 0;border-bottom:1px solid var(–bg);display:flex;align-items:flex-start;gap:8px;}
+.pf li{font-size:.84em;padding:6px 0;border-bottom:1px solid var(--bg);display:flex;align-items:flex-start;gap:8px;}
 .pf li:last-child{border-bottom:none;}
-.pf li::before{content:‘✓’;color:var(–green);font-weight:700;flex-shrink:0;margin-top:1px;}
-.btn-pk{display:block;text-align:center;padding:11px;border-radius:8px;font-weight:700;font-size:.85em;font-family:‘Raleway’,sans-serif;transition:.2s;}
-.btn-b{background:var(–blue);color:#fff;}
-.btn-b:hover{background:var(–blue2);}
-.btn-n{border:2px solid var(–navy);color:var(–navy);}
-.btn-n:hover{background:var(–navy);color:#fff;}
+.pf li::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;margin-top:1px;}
+.btn-pk{display:block;text-align:center;padding:11px;border-radius:8px;font-weight:700;font-size:.85em;font-family:'Raleway',sans-serif;transition:.2s;}
+.btn-b{background:var(--blue);color:#fff;}
+.btn-b:hover{background:var(--blue2);}
+.btn-n{border:2px solid var(--navy);color:var(--navy);}
+.btn-n:hover{background:var(--navy);color:#fff;}
 
-/* Options à la carte */
-.opts-title{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:.95em;color:var(–navy);margin-bottom:12px;}
+.opts-title{font-family:'Raleway',sans-serif;font-weight:700;font-size:.95em;color:var(--navy);margin-bottom:12px;}
 .opts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
-.opt{background:var(–white);border:1px solid var(–border);border-radius:var(–r);padding:13px 15px;display:flex;align-items:center;gap:11px;transition:.18s;}
-.opt:hover{border-color:var(–blue);}
+.opt{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:13px 15px;display:flex;align-items:center;gap:11px;transition:.18s;}
+.opt:hover{border-color:var(--blue);}
 .opt-ico{font-size:1.2em;flex-shrink:0;}
-.opt-name{font-weight:600;font-size:.84em;color:var(–navy);}
-.opt-desc{font-size:.74em;color:var(–gray2);}
-.opt-price{margin-left:auto;font-family:‘Raleway’,sans-serif;font-weight:800;color:var(–blue);font-size:.9em;white-space:nowrap;}
-/* Marge discrète visible pour toi mais pas pour le client (commenté dans le HTML) */
+.opt-name{font-weight:600;font-size:.84em;color:var(--navy);}
+.opt-desc{font-size:.74em;color:var(--gray2);}
+.opt-price{margin-left:auto;font-family:'Raleway',sans-serif;font-weight:800;color:var(--blue);font-size:.9em;white-space:nowrap;}
 
 /* ═══════════════ EXCLUSIONS ═══════════════ */
 .excl-w{max-width:780px;margin:auto;text-align:center;}
 .excl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px;}
-.excl-item{background:var(–white);border:1px solid #fecaca;border-radius:8px;padding:11px 13px;display:flex;align-items:center;gap:8px;font-size:.82em;color:#7f1d1d;text-align:left;}
-.excl-item::before{content:‘✕’;color:#ef4444;font-weight:700;flex-shrink:0;}
+.excl-item{background:var(--white);border:1px solid #fecaca;border-radius:8px;padding:11px 13px;display:flex;align-items:center;gap:8px;font-size:.82em;color:#7f1d1d;text-align:left;}
+.excl-item::before{content:'✕';color:#ef4444;font-weight:700;flex-shrink:0;}
 
 /* ═══════════════ CONTACT ═══════════════ */
 .ct-row{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start;}
-.ct-box{background:var(–white);border:1px solid var(–border);border-radius:14px;padding:28px;box-shadow:var(–sh2);}
-.ct-box h3{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:1em;color:var(–navy);margin-bottom:4px;}
-.ct-box p{font-size:.83em;color:var(–gray2);margin-bottom:18px;}
+.ct-box{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:28px;box-shadow:var(--sh2);}
+.ct-box h3{font-family:'Raleway',sans-serif;font-weight:700;font-size:1em;color:var(--navy);margin-bottom:4px;}
+.ct-box p{font-size:.83em;color:var(--gray2);margin-bottom:18px;}
 .ct-links{display:flex;flex-direction:column;gap:9px;}
-.clink{display:flex;align-items:center;gap:11px;padding:12px 15px;background:var(–bg);border:1px solid var(–border);border-radius:8px;color:var(–text);font-size:.86em;font-weight:500;transition:.18s;}
-.clink:hover{border-color:var(–blue);background:var(–blue-lt);color:var(–blue);}
+.clink{display:flex;align-items:center;gap:11px;padding:12px 15px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:.86em;font-weight:500;transition:.18s;}
+.clink:hover{border-color:var(--blue);background:var(--blue-lt);color:var(--blue);}
 .cl-ico{font-size:1.1em;flex-shrink:0;}
 .cl-lbl{font-weight:600;}
-.cl-val{margin-left:auto;color:var(–gray3);font-size:.82em;}
-.zone-box{background:var(–navy);border-radius:14px;padding:28px;}
-.zone-box h3{font-family:‘Raleway’,sans-serif;font-weight:700;font-size:1em;color:#fff;margin-bottom:5px;}
+.cl-val{margin-left:auto;color:var(--gray3);font-size:.82em;}
+.zone-box{background:var(--navy);border-radius:14px;padding:28px;}
+.zone-box h3{font-family:'Raleway',sans-serif;font-weight:700;font-size:1em;color:#fff;margin-bottom:5px;}
 .zone-box p{font-size:.82em;color:rgba(255,255,255,.5);margin-bottom:16px;}
 .zlist{list-style:none;display:flex;flex-direction:column;gap:6px;}
 .zlist li{display:flex;align-items:center;gap:8px;font-size:.84em;color:rgba(255,255,255,.75);padding:8px 12px;background:rgba(255,255,255,.05);border-radius:7px;}
-.zlist li::before{content:‘📍’;font-size:.85em;}
+.zlist li::before{content:'📍';font-size:.85em;}
 
 /* ═══════════════ FOOTER ═══════════════ */
-footer{background:var(–navy);color:rgba(255,255,255,.4);text-align:center;padding:24px 40px;font-size:.78em;}
+footer{background:var(--navy);color:rgba(255,255,255,.4);text-align:center;padding:24px 40px;font-size:.78em;}
 footer strong{color:rgba(255,255,255,.75);}
 
 /* ═══════════════ SCHEMA BOX ═══════════════ */
-.schema-box{background:var(–navy);border-radius:12px;padding:28px;margin-top:28px;}
-.sb-title{font-family:‘Raleway’,sans-serif;font-weight:800;font-size:.95em;color:#fff;margin-bottom:4px;}
+.schema-box{background:var(--navy);border-radius:12px;padding:28px;margin-top:28px;}
+.sb-title{font-family:'Raleway',sans-serif;font-weight:800;font-size:.95em;color:#fff;margin-bottom:4px;}
 .sb-sub{font-size:.78em;color:rgba(255,255,255,.45);margin-bottom:18px;}
 .sb-row{display:flex;gap:11px;margin-bottom:10px;align-items:flex-start;}
 .sb-n{width:24px;height:24px;border-radius:50%;background:rgba(29,106,245,.3);border:1px solid rgba(29,106,245,.5);color:#93c5fd;font-size:.72em;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;}
@@ -283,11 +275,8 @@ h2{font-size:1.45em;}
 .prod-grid,.steps,.opts-grid,.excl-grid{grid-template-columns:1fr;}
 }
 </style>
-
 </head>
 <body>
-
-<!-- ░░░ HEADER ░░░ -->
 
 <header>
   <div class="logo"><div class="logo-badge">🏠</div>Maison Connectée</div>
@@ -298,8 +287,6 @@ h2{font-size:1.45em;}
     <a href="#contact" class="nav-btn">📞 Devis gratuit</a>
   </nav>
 </header>
-
-<!-- ░░░ HERO ░░░ -->
 
 <section class="hero">
   <div class="hero-wrap">
@@ -312,7 +299,7 @@ h2{font-size:1.45em;}
         <a href="#contact" class="btn-ghost">Nous contacter</a>
       </div>
       <div class="wifi-warn">
-        ⚠️ <strong>Prérequis :</strong> Une box internet avec réseau <strong>Wi-Fi 2,4 GHz</strong> est indispensable. Non compatible 5 GHz uniquement.
+        ⚠️ <strong>Prérequis :</strong> Une box internet avec réseau <strong>Wi-Fi 2,4 GHz</strong> est indispensable.
       </div>
     </div>
     <div class="hcard">
@@ -323,8 +310,6 @@ h2{font-size:1.45em;}
     </div>
   </div>
 </section>
-
-<!-- ░░░ TRUST ░░░ -->
 
 <div class="trust">
   <div class="trust-inner">
@@ -337,8 +322,6 @@ h2{font-size:1.45em;}
   </div>
 </div>
 
-<!-- ░░░ FONCTIONNEMENT ░░░ -->
-
 <section class="sec">
   <div class="w">
     <div class="sh">
@@ -347,422 +330,114 @@ h2{font-size:1.45em;}
       <p class="sdesc">Pas besoin d'être technophile. On gère tout de A à Z.</p>
     </div>
     <div class="steps">
-      <div class="step"><div class="step-n">01</div><h3>Vous choisissez un pack</h3><p>On définit ensemble la configuration adaptée à votre logement et vos besoins.</p></div>
-      <div class="step"><div class="step-n">02</div><h3>On fournit le matériel</h3><p>Passerelle MOES, capteurs, caméra, sirène — tout inclus dans le prix affiché.</p></div>
-      <div class="step"><div class="step-n">03</div><h3>On installe et configure</h3><p>Pose des capteurs, installation passerelle, paramétrage alertes et scénarios.</p></div>
-      <div class="step"><div class="step-n">04</div><h3>Votre maison surveille</h3><p>Alertes sur téléphone, activation automatique à votre départ, désactivation au retour.</p></div>
+      <div class="step"><div class="step-n">01</div><h3>Vous choisissez un pack</h3><p>On définit ensemble la configuration adaptée à votre logement.</p></div>
+      <div class="step"><div class="step-n">02</div><h3>On fournit le matériel</h3><p>Passerelle MOES, capteurs, caméra, sirène — tout inclus.</p></div>
+      <div class="step"><div class="step-n">03</div><h3>On installe et configure</h3><p>Pose des capteurs et paramétrage des alertes.</p></div>
+      <div class="step"><div class="step-n">04</div><h3>Votre maison surveille</h3><p>Alertes sur téléphone et activation automatique.</p></div>
     </div>
   </div>
 </section>
-
-<!-- ░░░ PRODUITS ░░░ -->
 
 <section class="sec sec-alt" id="produits">
   <div class="w">
     <div class="sh">
       <div class="lbl lbl-b">Équipements MOES · Zigbee 3.0</div>
       <h2>Du matériel fiable, tout inclus</h2>
-      <p class="sdesc">Tous nos équipements sont de marque <strong>MOES</strong>, compatibles Tuya Zigbee 3.0. Application Smart Life gratuite sur iPhone et Android. Réseau Wi-Fi <strong>2,4 GHz obligatoire</strong>.</p>
+      <p class="sdesc">Tous nos équipements sont de marque <strong>MOES</strong>. App Smart Life gratuite.</p>
     </div>
 
-```
-<!-- Passerelle focus -->
-<div class="gw-row">
-  <div>
-    <div class="gw-lbl">🔌 Cœur du système</div>
-    <h3>Passerelle Zigbee MOES</h3>
-    <p>Le cerveau de votre installation. Elle relie tous vos capteurs et les connecte à votre smartphone via le réseau Wi-Fi. Le protocole Zigbee traverse mieux les murs que le Wi-Fi, consomme moins et assure une meilleure stabilité pour les capteurs sur piles.</p>
-    <div class="wifi-alert">
-      ⚠️ <strong>Wi-Fi 2,4 GHz requis.</strong> Si votre box n'émet que du 5 GHz, l'installation n'est pas possible sans répéteur 2,4 GHz. On vérifie cela avant toute intervention.
-    </div>
-  </div>
-  <div class="gw-feats">
-    <div class="gw-feat"><div class="gw-fi">📡</div><div class="gw-ft"><strong>Jusqu'à 128 appareils connectés</strong>Capteurs, caméras, prises, ampoules — tout dans une seule app</div></div>
-    <div class="gw-feat"><div class="gw-fi">🔋</div><div class="gw-ft"><strong>Autonomie piles capteurs</strong>Jusqu'à 2 ans selon le modèle et la fréquence d'utilisation (fabricant)</div></div>
-    <div class="gw-feat"><div class="gw-fi">📱</div><div class="gw-ft"><strong>Smart Life — gratuite iOS & Android</strong>Interface simple, en français, contrôlable à distance</div></div>
-    <div class="gw-feat"><div class="gw-fi">🏠</div><div class="gw-ft"><strong>Fonctionne localement</strong>Les automatisations continuent même en cas de panne internet</div></div>
-  </div>
-</div>
-
-<!-- Grille produits avec photos "non contractuelles" -->
-<div class="prod-grid">
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8" y="20" width="48" height="28" rx="6" fill="#1e2e4a"/>
-        <rect x="12" y="24" width="40" height="20" rx="4" fill="#253555"/>
-        <circle cx="22" cy="34" r="5" fill="#1d6af5" opacity=".9"/>
-        <circle cx="22" cy="34" r="2.5" fill="#60a5fa"/>
-        <rect x="30" y="30" width="16" height="2.5" rx="1.2" fill="#374c6e"/>
-        <rect x="30" y="35" width="11" height="2.5" rx="1.2" fill="#374c6e"/>
-        <rect x="26" y="48" width="12" height="4" rx="2" fill="#1a2744"/>
-        <path d="M16 20Q16 12 32 12Q48 12 48 20" stroke="#1d6af5" stroke-width="1.4" fill="none" stroke-dasharray="3 2"/>
-      </svg>
-    </div>
-    <div class="pc-name">Passerelle Zigbee MOES</div>
-    <div class="pc-desc">Cerveau du système. Connexion Wi-Fi 2,4 GHz. Jusqu'à 128 appareils.</div>
-    <span class="badge badge-b">Tous les packs</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <rect x="16" y="14" width="32" height="26" rx="5" fill="#1e2e4a"/>
-        <circle cx="32" cy="27" r="9" fill="#253555"/>
-        <circle cx="32" cy="27" r="5.5" fill="#1a2540"/>
-        <circle cx="32" cy="27" r="2.5" fill="#1d6af5"/>
-        <circle cx="34" cy="25" r=".9" fill="#93c5fd" opacity=".7"/>
-        <rect x="20" y="40" width="24" height="4" rx="2" fill="#1e2e4a"/>
-        <rect x="28" y="44" width="8" height="3" rx="1.5" fill="#374c6e"/>
-        <circle cx="52" cy="16" r="3" fill="#ef4444" opacity=".8"/>
-      </svg>
-    </div>
-    <div class="pc-name">Caméra intérieure HD</div>
-    <div class="pc-desc">Vision nocturne. Accès vidéo depuis votre téléphone. Enregistrement mouvement continu.</div>
-    <span class="badge badge-g">Tous les packs</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <rect x="10" y="24" width="30" height="22" rx="5" fill="#1e2e4a"/>
-        <circle cx="25" cy="35" r="7" fill="#253555"/>
-        <circle cx="25" cy="35" r="4" fill="#1a2540"/>
-        <circle cx="25" cy="35" r="1.8" fill="#1d6af5"/>
-        <rect x="42" y="10" width="12" height="18" rx="2.5" fill="#f59e0b" opacity=".85"/>
-        <rect x="44" y="13" width="8" height="2" rx="1" fill="#fef3c7" opacity=".6"/>
-        <rect x="44" y="17" width="8" height="2" rx="1" fill="#fef3c7" opacity=".6"/>
-        <rect x="44" y="21" width="8" height="2" rx="1" fill="#fef3c7" opacity=".6"/>
-        <rect x="46" y="28" width="4" height="6" rx="1" fill="#374c6e"/>
-      </svg>
-    </div>
-    <div class="pc-name">Caméra extérieure solaire</div>
-    <div class="pc-desc">Autonomie solaire, zéro câblage. Entrée, jardin, garage.</div>
-    <span class="badge badge-a">Pack M et L</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <rect x="10" y="22" width="20" height="28" rx="5" fill="#1e2e4a"/>
-        <rect x="13" y="25" width="14" height="22" rx="3" fill="#253555"/>
-        <circle cx="20" cy="36" r="3" fill="#1d6af5"/>
-        <rect x="34" y="25" width="18" height="22" rx="4" fill="#374c6e" opacity=".5"/>
-        <path d="M30 28L30 46" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="2 2"/>
-        <path d="M20 18Q20 12 28 12" stroke="#f59e0b" stroke-width="1.2" fill="none"/>
-      </svg>
-    </div>
-    <div class="pc-name">Détecteur ouverture MOES</div>
-    <div class="pc-desc">Porte ou fenêtre. Alerte instantanée. Pile CR2032 incluse.</div>
-    <span class="badge badge-g">Pile ≤ 2 ans (fabricant)</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <path d="M16 46L32 20L48 46Z" fill="#1e2e4a"/>
-        <path d="M20 44L32 23L44 44Z" fill="#253555"/>
-        <circle cx="32" cy="37" r="5" fill="#1d6af5"/>
-        <circle cx="32" cy="37" r="2.2" fill="#93c5fd"/>
-        <path d="M20 26Q14 26 12 33" stroke="#f59e0b" stroke-width="1.2" fill="none" stroke-dasharray="2 2"/>
-        <path d="M44 26Q50 26 52 33" stroke="#f59e0b" stroke-width="1.2" fill="none" stroke-dasharray="2 2"/>
-        <rect x="28" y="46" width="8" height="3" rx="1.5" fill="#374c6e"/>
-      </svg>
-    </div>
-    <div class="pc-name">Détecteur mouvement PIR</div>
-    <div class="pc-desc">Déclenche alerte ou lumière si présence détectée. Pile incluse.</div>
-    <span class="badge badge-g">Pile ≤ 2 ans (fabricant)</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <rect x="18" y="18" width="28" height="28" rx="6" fill="#1e2e4a"/>
-        <rect x="22" y="22" width="20" height="20" rx="4" fill="#253555"/>
-        <circle cx="32" cy="32" r="6" fill="#1e2e4a"/>
-        <rect x="29.5" y="24" width="3" height="5.5" rx="1.5" fill="#374c6e"/>
-        <rect x="35" y="24" width="3" height="5.5" rx="1.5" fill="#374c6e"/>
-        <circle cx="32" cy="39" r="1.8" fill="#1d6af5"/>
-        <circle cx="50" cy="18" r="3.5" fill="#22c55e" opacity=".9"/>
-      </svg>
-    </div>
-    <div class="pc-name">Sirène Zigbee 90 dB MOES</div>
-    <div class="pc-desc">Alarme sonore puissante. Branchement sur prise murale standard.</div>
-    <span class="badge badge-a">Pack M et L</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <rect x="16" y="16" width="32" height="32" rx="7" fill="#1e2e4a"/>
-        <rect x="20" y="20" width="24" height="24" rx="5" fill="#253555"/>
-        <circle cx="32" cy="32" r="6" fill="#1a2540"/>
-        <rect x="29.5" y="24.5" width="3" height="6" rx="1.5" fill="#374c6e"/>
-        <rect x="34" y="24.5" width="3" height="6" rx="1.5" fill="#374c6e"/>
-        <circle cx="32" cy="40" r="1.8" fill="#1d6af5"/>
-        <circle cx="48" cy="18" r="3" fill="#22c55e" opacity=".85"/>
-      </svg>
-    </div>
-    <div class="pc-name">Prise connectée MOES</div>
-    <div class="pc-desc">Allume lampe ou radio automatiquement. Simulation de présence réaliste.</div>
-    <span class="badge badge-a">Pack M et L</span>
-  </div>
-
-  <div class="pc">
-    <div class="pc-img">
-      <svg viewBox="0 0 64 64" fill="none">
-        <ellipse cx="32" cy="28" rx="14" ry="14" fill="#253555"/>
-        <ellipse cx="32" cy="28" rx="11" ry="11" fill="#1e2e4a"/>
-        <circle cx="32" cy="28" r="5" fill="#f59e0b" opacity=".85"/>
-        <rect x="28" y="42" width="8" height="10" rx="3" fill="#253555"/>
-        <rect x="26" y="50" width="12" height="3" rx="1.5" fill="#374c6e"/>
-      </svg>
-    </div>
-    <div class="pc-name">Ampoule connectée E27</div>
-    <div class="pc-desc">Couleur et intensité variables. Simulation de présence. Scènes ambiance.</div>
-    <span class="badge badge-g">Option à la carte</span>
-  </div>
-
-</div>
-
-<p style="margin-top:14px;font-size:.75em;color:var(--gray3);text-align:center;">* Illustrations représentatives — photos non contractuelles. Produits de marque MOES, compatibles Tuya Zigbee 3.0.</p>
-```
-
-  </div>
-</section>
-
-<!-- ░░░ ÉVOLUTIF ░░░ -->
-
-<section class="sec">
-  <div class="w">
-    <div class="sh">
-      <div class="lbl lbl-b">Évolutivité</div>
-      <h2>Un système ouvert qui grandit avec vous</h2>
-      <p class="sdesc">Contrairement aux systèmes propriétaires fermés, notre installation Tuya Zigbee peut être enrichie à tout moment sans tout recommencer.</p>
-    </div>
-    <div class="evol-grid">
-      <div class="evol-card"><div class="ec-ico">📷</div><div><div class="ec-title">Caméra supplémentaire</div><div class="ec-desc">Intérieure ou solaire extérieure — n'importe quelle caméra MOES Zigbee s'ajoute en quelques minutes.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🚪</div><div><div class="ec-title">Capteurs de porte / fenêtre</div><div class="ec-desc">Ajout de détecteurs sur toutes les ouvertures sans toucher à l'installation existante.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🏃</div><div><div class="ec-title">Détecteurs mouvement</div><div class="ec-desc">Couloir, escalier, chambre — on étend la couverture de détection selon vos besoins.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">💡</div><div><div class="ec-title">Ampoules connectées</div><div class="ec-desc">Eclairage automatique selon présence ou heure. Ambiance couleur et intensité variable.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🔌</div><div><div class="ec-title">Prises connectées</div><div class="ec-desc">Lampes, radio, TV — simulation de présence renforcée pour dissuader les intrusions.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🌡️</div><div><div class="ec-title">Capteurs temp. / humidité</div><div class="ec-desc">Surveillance conditions intérieures avec alertes si valeurs anormales.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🔔</div><div><div class="ec-title">Sirène supplémentaire</div><div class="ec-desc">Étage, sous-sol ou dépendance — alerte sonore dans toute la maison.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">🔘</div><div><div class="ec-title">Bouton scène physique</div><div class="ec-desc">Bouton poussoir discret pour armer/désarmer sans toucher au téléphone. Peut être caché.</div></div></div>
-      <div class="evol-card"><div class="ec-ico">👨‍👩‍👦</div><div><div class="ec-title">Plusieurs téléphones</div><div class="ec-desc">Tous les membres de la famille reçoivent les alertes sur leur propre iPhone ou Android.</div></div></div>
+    <div class="gw-row">
+      <div>
+        <div class="gw-lbl">🔌 Cœur du système</div>
+        <h3>Passerelle Zigbee MOES</h3>
+        <p>Le cerveau de votre installation. Le protocole Zigbee assure une meilleure stabilité pour les capteurs sur piles.</p>
+        <div class="wifi-alert">
+          ⚠️ <strong>Wi-Fi 2,4 GHz requis.</strong> On vérifie cela avant toute intervention.
+        </div>
+      </div>
+      <div class="gw-feats">
+        <div class="gw-feat"><div class="gw-fi">📡</div><div class="gw-ft"><strong>Jusqu'à 128 appareils</strong>Capteurs, caméras, prises, ampoules.</div></div>
+        <div class="gw-feat"><div class="gw-fi">🔋</div><div class="gw-ft"><strong>Autonomie piles</strong>Jusqu'à 2 ans selon usage.</div></div>
+        <div class="gw-feat"><div class="gw-fi">📱</div><div class="gw-ft"><strong>Smart Life gratuite</strong>Interface simple en français.</div></div>
+      </div>
     </div>
 
-```
-<!-- Schéma activation -->
-<div class="schema-box">
-  <div class="sb-title">⚙️ Comment armer et désarmer</div>
-  <div class="sb-sub">Entièrement automatique ou manuel — selon votre préférence.</div>
-  <div class="sb-row"><div class="sb-n">1</div><div class="sb-t"><strong>Vous partez</strong> → votre téléphone quitte la zone → système armé automatiquement → notification envoyée</div></div>
-  <div class="sb-row"><div class="sb-n">2</div><div class="sb-t"><strong>Vous rentrez</strong> → votre téléphone revient → système désarmé → notification envoyée</div></div>
-  <div class="sb-row"><div class="sb-n">3</div><div class="sb-t"><strong>Bouton poussoir discret</strong> (optionnel) → arme ou désarme en un appui, sans téléphone. Peut être caché derrière un meuble.</div></div>
-  <div class="sb-row"><div class="sb-n">4</div><div class="sb-t"><strong>Intrusion détectée</strong> → sirène + notification immédiate → vérification via votre caméra depuis l'application</div></div>
-  <div class="sb-note">
-    ℹ️ <strong style="color:#fff;">À savoir :</strong> La caméra enregistre les mouvements selon sa propre détection — indépendamment du déclenchement de la sirène. Notre système est une solution de <strong style="color:#fff;">sécurité dissuasive et d'alerte</strong>, pas un système d'alarme certifié NF avec télésurveillance professionnelle.
-  </div>
-</div>
-```
-
-  </div>
-</section>
-
-<!-- ░░░ COMPARATIF ░░░ -->
-
-<section class="sec sec-alt" id="comparatif">
-  <div class="w">
-    <div class="sh">
-      <div class="lbl lbl-a">Comparatif</div>
-      <h2>Pourquoi notre solution est différente</h2>
-      <p class="sdesc">Somfy, Diagral et les kits grande surface sont des écosystèmes fermés, non installés et souvent soumis à abonnement mensuel.</p>
-    </div>
-    <table class="ct">
-      <thead>
-        <tr>
-          <th>Critère</th>
-          <th>Somfy / Diagral / Grande surface</th>
-          <th>Notre offre MOES Zigbee</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Prix kit de base</td><td>200 – 600 €</td><td><span class="chip cg">149 – 349 € tout compris</span></td></tr>
-        <tr><td>Matériel inclus</td><td><span class="chip cr">✕ À acheter séparément</span></td><td><span class="chip cg">✓ Inclus</span></td></tr>
-        <tr><td>Installation incluse</td><td><span class="chip cr">✕ À votre charge</span></td><td><span class="chip cg">✓ Incluse</span></td></tr>
-        <tr><td>Configuration incluse</td><td><span class="chip cr">✕ À votre charge</span></td><td><span class="chip cg">✓ Incluse</span></td></tr>
-        <tr><td>Abonnement mensuel</td><td><span class="chip cr">Souvent requis pour alertes à distance</span></td><td><span class="chip cg">✗ Aucun</span></td></tr>
-        <tr><td>Ajout capteurs futurs</td><td><span class="chip cr">Marque imposée uniquement</span></td><td><span class="chip cg">✓ Toute marque Zigbee compatible</span></td></tr>
-        <tr><td>Ajout caméra future</td><td><span class="chip cr">Souvent impossible</span></td><td><span class="chip cg">✓ En quelques minutes</span></td></tr>
-        <tr class="hl"><td>Application smartphone</td><td><span class="chip ca">Propriétaire à la marque</span></td><td><span class="chip cb">Smart Life — gratuite iOS & Android</span></td></tr>
-        <tr class="hl"><td>Formation utilisateur</td><td><span class="chip cr">✕ Non incluse</span></td><td><span class="chip cg">✓ Incluse</span></td></tr>
-      </tbody>
-    </table>
-    <div class="callout">
-      💡 <strong>Exemple concret :</strong> Un kit Somfy Protect coûte environ 300 € hors installation, avec un abonnement mensuel pour les alertes à distance. Sur 3 ans, le coût dépasse facilement 600 €. Notre Pack Confort à 249 € est livré, installé, configuré — sans abonnement.
+    <div class="prod-grid">
+      <div class="pc"><div class="pc-name">Passerelle Zigbee</div><span class="badge badge-b">Tous les packs</span></div>
+      <div class="pc"><div class="pc-name">Caméra intérieure</div><span class="badge badge-g">Tous les packs</span></div>
+      <div class="pc"><div class="pc-name">Caméra solaire</div><span class="badge badge-a">Pack M et L</span></div>
+      <div class="pc"><div class="pc-name">Détecteur ouverture</div><span class="badge badge-g">Inclus</span></div>
+      <div class="pc"><div class="pc-name">Détecteur mouvement</div><span class="badge badge-g">Inclus</span></div>
+      <div class="pc"><div class="pc-name">Sirène Zigbee</div><span class="badge badge-a">Pack M et L</span></div>
+      <div class="pc"><div class="pc-name">Prise connectée</div><span class="badge badge-a">Pack M et L</span></div>
+      <div class="pc"><div class="pc-name">Ampoule connectée</div><span class="badge badge-g">Option</span></div>
     </div>
   </div>
 </section>
-
-<!-- ░░░ PACKS ░░░ -->
 
 <section class="sec" id="packs">
   <div class="w">
     <div class="sh">
       <div class="lbl lbl-b">Tarifs</div>
       <h2>Nos packs tout inclus</h2>
-      <p class="sdesc">Matériel MOES fourni, installation et configuration incluses. Prix fixe, sans abonnement, sans surprise.</p>
     </div>
-
-```
-<div class="packs-grid">
-
-  <!-- PACK S -->
-  <div class="pk">
-    <div class="pk-ico">🔐</div>
-    <div class="pk-lbl">Pack S</div>
-    <div class="pk-title">Essentiel</div>
-    <div class="pk-desc">L'essentiel pour surveiller votre entrée et être alerté immédiatement.</div>
-    <div class="pk-price-row">
-      <div class="pk-price"><sup>€</sup>149</div>
-    </div>
-    <div class="pk-note">Matériel + installation + configuration inclus</div>
-    <div class="div"></div>
-    <ul class="pf">
-      <li>Passerelle Zigbee MOES installée</li>
-      <li>1 caméra intérieure HD</li>
-      <li>2 détecteurs d'ouverture</li>
-      <li>1 détecteur de mouvement</li>
-      <li>Alertes temps réel smartphone</li>
-      <li>Application Smart Life configurée</li>
-      <li>Formation à l'utilisation incluse</li>
-    </ul>
-    <a href="#contact" class="btn-pk btn-n">Choisir ce pack</a>
-  </div>
-
-  <!-- PACK M -->
-  <div class="pk pop">
-    <div class="pk-ribbon">LE PLUS CHOISI</div>
-    <div class="pk-ico">🏠</div>
-    <div class="pk-lbl">Pack M</div>
-    <div class="pk-title">Confort & Sécurité</div>
-    <div class="pk-desc">Sécurité complète + simulation de présence dissuasive.</div>
-    <div class="pk-price-row">
-      <div class="pk-price"><sup>€</sup>249</div>
-    </div>
-    <div class="pk-note">Matériel + installation + configuration inclus</div>
-    <div class="div"></div>
-    <ul class="pf">
-      <li>Tout le Pack S inclus</li>
-      <li>1 caméra extérieure solaire</li>
-      <li>4 détecteurs d'ouverture</li>
-      <li>1 sirène intérieure 90 dB</li>
-      <li>2 prises connectées (lampes auto)</li>
-      <li>Mode absence automatique</li>
-      <li>Mode nuit automatique</li>
-      <li>Formation complète</li>
-    </ul>
-    <a href="#contact" class="btn-pk btn-b">Choisir ce pack</a>
-  </div>
-
-  <!-- PACK L -->
-  <div class="pk">
-    <div class="pk-ico">⭐</div>
-    <div class="pk-lbl">Pack L</div>
-    <div class="pk-title">Premium</div>
-    <div class="pk-desc">Solution complète pour une maison entièrement surveillée.</div>
-    <div class="pk-price-row">
-      <div class="pk-price"><sup>€</sup>349</div>
-    </div>
-    <div class="pk-note">Matériel + installation + configuration inclus</div>
-    <div class="div"></div>
-    <ul class="pf">
-      <li>Tout le Pack M inclus</li>
-      <li>2 caméras supplémentaires</li>
-      <li>6 détecteurs d'ouverture</li>
-      <li>2 détecteurs de mouvement</li>
-      <li>Prises + ampoules connectées</li>
-      <li>Capteur temp. / humidité inclus</li>
-      <li>Scénarios personnalisés avancés</li>
-      <li>Support téléphonique 30 jours offert</li>
-    </ul>
-    <a href="#contact" class="btn-pk btn-n">Choisir ce pack</a>
-  </div>
-
-</div>
-
-<!-- OPTIONS À LA CARTE -->
-<div style="margin-top:6px;">
-  <div class="opts-title">➕ Options à la carte — vous avez besoin de plus ou d'une configuration différente ?</div>
-  <p style="font-size:.82em;color:var(--gray2);margin-bottom:14px;">Chaque pack est personnalisable. Si vous souhaitez 2 caméras plutôt qu'une, ou plus de détecteurs, on ajuste le devis ci-dessous.</p>
-  <div class="opts-grid">
-    <div class="opt"><div class="opt-ico">🚪</div><div><div class="opt-name">Détecteur ouverture supp.</div><div class="opt-desc">Porte ou fenêtre supplémentaire</div></div><div class="opt-price">+25 €</div></div>
-    <div class="opt"><div class="opt-ico">📷</div><div><div class="opt-name">Caméra intérieure HD supp.</div><div class="opt-desc">Caméra supplémentaire, config incluse</div></div><div class="opt-price">+45 €</div></div>
-    <div class="opt"><div class="opt-ico">📷</div><div><div class="opt-name">Caméra extérieure solaire supp.</div><div class="opt-desc">Sans câblage, config incluse</div></div><div class="opt-price">+65 €</div></div>
-    <div class="opt"><div class="opt-ico">🏃</div><div><div class="opt-name">Détecteur mouvement supp.</div><div class="opt-desc">Pièce ou couloir supplémentaire</div></div><div class="opt-price">+30 €</div></div>
-    <div class="opt"><div class="opt-ico">🔌</div><div><div class="opt-name">Prise connectée supp.</div><div class="opt-desc">Simulation présence renforcée</div></div><div class="opt-price">+25 €</div></div>
-    <div class="opt"><div class="opt-ico">💡</div><div><div class="opt-name">Ampoule connectée E27 supp.</div><div class="opt-desc">Eclairage automatique / ambiance</div></div><div class="opt-price">+25 €</div></div>
-    <div class="opt"><div class="opt-ico">🔔</div><div><div class="opt-name">Sirène supplémentaire</div><div class="opt-desc">Étage, sous-sol ou dépendance</div></div><div class="opt-price">+40 €</div></div>
-    <div class="opt"><div class="opt-ico">🌡️</div><div><div class="opt-name">Capteur temp. / humidité supp.</div><div class="opt-desc">Pièce supplémentaire</div></div><div class="opt-price">+25 €</div></div>
-    <div class="opt"><div class="opt-ico">🔘</div><div><div class="opt-name">Bouton scène discret</div><div class="opt-desc">Arme/désarme sans téléphone</div></div><div class="opt-price">+20 €</div></div>
-  </div>
-  <p style="margin-top:10px;font-size:.76em;color:var(--gray3);">* Options ajoutables lors de l'installation ou lors d'une intervention ultérieure.</p>
-</div>
-```
-
-  </div>
-</section>
-
-<!-- ░░░ EXCLUSIONS ░░░ -->
-
-<section class="sec sec-alt">
-  <div class="excl-w">
-    <div class="lbl lbl-b" style="margin-bottom:10px;">Transparence</div>
-    <h2>Ce que nous ne faisons pas</h2>
-    <p class="sdesc" style="margin:0 auto;">Notre intervention se limite à la pose des capteurs et à la configuration logicielle. Aucune intervention sur votre installation électrique.</p>
-    <div class="excl-grid">
-      <div class="excl-item">Travaux électriques 230V</div>
-      <div class="excl-item">Système d'alarme certifié NF</div>
-      <div class="excl-item">Télésurveillance professionnelle</div>
-      <div class="excl-item">Modification tableau électrique</div>
-      <div class="excl-item">Dépannage ou câblage électrique</div>
-      <div class="excl-item">Garantie d'économies chiffrées</div>
+    <div class="packs-grid">
+      <div class="pk">
+        <div class="pk-ico">🔐</div>
+        <div class="pk-title">Pack S</div>
+        <div class="pk-price-row"><div class="pk-price"><sup>€</sup>149</div></div>
+        <ul class="pf">
+          <li>Passerelle MOES</li>
+          <li>1 caméra intérieure</li>
+          <li>2 détecteurs ouverture</li>
+          <li>1 détecteur mouvement</li>
+        </ul>
+        <a href="#contact" class="btn-pk btn-n">Choisir S</a>
+      </div>
+      <div class="pk pop">
+        <div class="pk-ribbon">LE PLUS CHOISI</div>
+        <div class="pk-ico">🏠</div>
+        <div class="pk-title">Pack M</div>
+        <div class="pk-price-row"><div class="pk-price"><sup>€</sup>249</div></div>
+        <ul class="pf">
+          <li>Tout le Pack S</li>
+          <li>1 caméra extérieure solaire</li>
+          <li>4 détecteurs ouverture</li>
+          <li>1 sirène + 2 prises</li>
+        </ul>
+        <a href="#contact" class="btn-pk btn-b">Choisir M</a>
+      </div>
+      <div class="pk">
+        <div class="pk-ico">⭐</div>
+        <div class="pk-title">Pack L</div>
+        <div class="pk-price-row"><div class="pk-price"><sup>€</sup>349</div></div>
+        <ul class="pf">
+          <li>Tout le Pack M</li>
+          <li>2 caméras supp.</li>
+          <li>6 détecteurs ouverture</li>
+          <li>Ampoules + Capteur T°</li>
+        </ul>
+        <a href="#contact" class="btn-pk btn-n">Choisir L</a>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- ░░░ CONTACT ░░░ -->
 
 <section class="sec" id="contact">
   <div class="w">
-    <div class="sh">
-      <div class="lbl lbl-g">Contact</div>
-      <h2>Parlons de votre projet</h2>
-      <p class="sdesc">Devis gratuit, sans engagement. Réponse rapide.</p>
-    </div>
     <div class="ct-row">
       <div class="ct-box">
         <h3>Nous joindre</h3>
-        <p>Par téléphone, SMS ou email — selon ce qui vous convient.</p>
         <div class="ct-links">
-          <a href="tel:0649080800" class="clink"><span class="cl-ico">📞</span><span class="cl-lbl">Appel direct</span><span class="cl-val">06 49 08 08 00</span></a>
-          <a href="sms:0649080800" class="clink"><span class="cl-ico">💬</span><span class="cl-lbl">SMS / WhatsApp</span><span class="cl-val">06 49 08 08 00</span></a>
-          <a href="mailto:contact@maisonconnectee.fr" class="clink"><span class="cl-ico">✉️</span><span class="cl-lbl">Email</span><span class="cl-val">contact@maisonconnectee.fr</span></a>
+          <a href="tel:0649080800" class="clink">📞 06 49 08 08 00</a>
+          <a href="mailto:contact@maisonconnectee.fr" class="clink">✉️ contact@maisonconnectee.fr</a>
         </div>
-        <p style="margin-top:16px;margin-bottom:0;font-size:.76em;color:var(--gray3);">Réponse sous 24h · Intervention sur rendez-vous</p>
       </div>
       <div class="zone-box">
         <h3>📍 Zone d'intervention</h3>
-        <p>Déplacement gratuit dans un rayon de 30 km autour de Pont-à-Vendin.</p>
         <ul class="zlist">
-          <li>Pont-à-Vendin</li>
-          <li>Harnes</li>
-          <li>Lens et agglomération</li>
-          <li>Hénin-Beaumont</li>
-          <li>Carvin · Courrières</li>
-          <li>Liévin · Avion</li>
+          <li>Pont-à-Vendin et 30km alentours</li>
+          <li>Lens · Douai · Arras</li>
         </ul>
       </div>
     </div>
@@ -770,8 +445,7 @@ h2{font-size:1.45em;}
 </section>
 
 <footer>
-  <strong>Maison Connectée</strong> — Installation domotique MOES · Zigbee 3.0 · Tuya Smart Life · Nord-Pas-de-Calais<br>
-  <span style="margin-top:4px;display:block;">contact@maisonconnectee.fr · 06 49 08 08 00</span>
+  <strong>Maison Connectée</strong> — Installation MOES Zigbee 3.0 · Nord-Pas-de-Calais
 </footer>
 
 </body>
